@@ -2,7 +2,7 @@
 
 本工程面向嘉立创「天猛星 MSPM0G3507」开发板和配套 TB6612 扩展板，不是 TI LP-MSPM0G3507 LaunchPad 工程。工程使用 MSPM0 SDK 2.11.0.07、SysConfig 1.28.0、TI Arm Clang 5.1.1 LTS 和 XDS110（SWD）。
 
-这是整个系列的**基础模板**：只保留让小车稳定跑起来所必需的模块，不含陀螺仪和比赛任务逻辑，适合作为新工程的起点。在其之上继续开发的比赛版本见 [2026-h-line-car](https://github.com/luxiangrui839-create/2026-h-line-car)，系列索引见 [lxr-git](https://github.com/luxiangrui839-create/lxr-git)。
+这是**基础模板工程**：只保留让小车稳定跑起来所必需的模块，不含陀螺仪和比赛任务逻辑，适合作为新工程的起点。
 
 功能包括：鱼眼 12 路灰度 UART 接收、20 kHz 双路电机 PWM、循迹 PD 与双轮速度 PI 串级控制、左右 AB 编码器二倍频测速、SSD1306 128x64 OLED 遥测显示，以及串口失联/丢线停车保护。
 
